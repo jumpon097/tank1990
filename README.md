@@ -31,3 +31,6 @@
 JSNES 3.1.0 • Ben Firshman and contributors • Apache 2.0, see LICENSE-JSNES.txt
 Snes9x • https://github.com/snes9xgit/snes9x • personal non-commercial use, see LICENSE-SNES9X.txt
 WebAssembly build and shim: @wasm-gaming/snes9x-wasm 0.3.1 • https://github.com/wasm-gaming/snes9x-wasm • wrapper distributed under MIT, core subject to its own license.
+## ตั้งค่าจอย 3.1
+เปิดเกมก่อนแล้วแตะ ตั้งค่าจอย หรือกด C เลือกระบบ SNES สำหรับ .smc/.sfc หรือ NES สำหรับ .nes เลือกจอยที่จะแก้ แล้วแตะช่องคำสั่งและกดปุ่มจริงหรือโยกก้านทีละทิศ หากเลือกปุ่มที่ใช้อยู่จะสลับตำแหน่งกัน ระบบบันทึกทันทีตามจอยและระบบเกม กด เสร็จ เพื่อกลับ
+ปิด ใช้ก้านซ้ายเดินด้วย หากต้องการใช้เฉพาะ D-pad เพิ่มช่วงกันจอยไหลได้หากตัวละครเดินเอง เลือก ไม่กำหนด เพื่อยกเลิกปุ่มลัดคลังหรือพักเกม เมื่อเปลี่ยนจอยให้กดปุ่มบนจอยก่อน
