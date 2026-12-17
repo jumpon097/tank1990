@@ -1,6 +1,6 @@
 const base=self.registration.scope;
 const prefix='tank90:'+base+':';
-const version=prefix+'1';
+const version=prefix+'2-personal';
 const files=['index.html','manifest.webmanifest','icon-192.png','icon-512.png','maskable-512.png'].map(f=>new URL(f,base).href);
 self.addEventListener('install',ev=>ev.waitUntil((async()=>{
  const cache=await caches.open(version);
