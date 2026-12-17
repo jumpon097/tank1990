@@ -1,8 +1,8 @@
 {
-  "name": "NES Arcade • Offline",
-  "short_name": "NES Arcade",
+  "name": "Retro Arcade • Offline",
+  "short_name": "Retro Arcade",
   "lang": "th",
-  "description": "คลังเกม NES ส่วนตัว เล่นออฟไลน์ สลับเกมและบันทึกแยกรายเกม",
+  "description": "คลังเกม NES และ SNES ส่วนตัว เล่นออฟไลน์ สลับเกมและบันทึกแยกรายเกม",
   "id": "./",
   "start_url": "./",
   "scope": "./",
