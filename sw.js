@@ -1,10 +1,11 @@
 const base=self.registration.scope;
 const prefix='tank90:'+base+':';
-const version=prefix+'3.1-personal';
+const version=prefix+'3.2-ios-audio-personal';
 const files=['index.html','snes9x.js','snes9x.wasm','manifest.webmanifest','icon-192.png','icon-512.png','maskable-512.png'].map(f=>new URL(f,base).href);
 self.addEventListener('install',ev=>ev.waitUntil((async()=>{
  const cache=await caches.open(version);
  await cache.addAll(files.map(url=>new Request(url,{cache:'reload'})));
+ await self.skipWaiting();
 })()));
 self.addEventListener('activate',ev=>ev.waitUntil((async()=>{
  for(const key of await caches.keys())if(key.startsWith(prefix)&&key!==version)await caches.delete(key);
